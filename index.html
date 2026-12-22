@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PACE サポート・プライバシーポリシー</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f7f7f5;
+      --card: #ffffff;
+      --text: #111111;
+      --sub: #4b5563;
+      --border: #e5e7eb;
+      --accent: #ea580c;
+      --ok-bg: #ecfdf5;
+      --ok-text: #065f46;
+      --warn-bg: #fff7ed;
+      --warn-text: #9a3412;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f131a;
+        --card: #171d27;
+        --text: #f3f4f6;
+        --sub: #9ca3af;
+        --border: #263042;
+        --accent: #fb923c;
+        --ok-bg: #064e3b;
+        --ok-text: #a7f3d0;
+        --warn-bg: #431407;
+        --warn-text: #fed7aa;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 28px 18px 64px;
+    }
+    header {
+      margin-bottom: 24px;
+    }
+    h1 {
+      font-size: 1.75rem;
+      margin: 0 0 6px;
+      letter-spacing: -0.01em;
+    }
+    .subtitle {
+      margin: 0;
+      color: var(--sub);
+      font-size: 0.95rem;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 16px 0 24px;
+    }
+    nav a {
+      text-decoration: none;
+      color: var(--text);
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      margin-bottom: 16px;
+    }
+    h2 {
+      font-size: 1.15rem;
+      margin: 0 0 12px;
+    }
+    h3 {
+      font-size: 0.98rem;
+      margin: 16px 0 6px;
+    }
+    p, li {
+      font-size: 0.94rem;
+      color: var(--text);
+    }
+    ul, ol {
+      padding-left: 20px;
+      margin: 8px 0;
+    }
+    .status-badge {
+      display: inline-block;
+      background: var(--ok-bg);
+      color: var(--ok-text);
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+    .callout {
+      background: var(--warn-bg);
+      color: var(--warn-text);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 0.9rem;
+      margin-top: 10px;
+    }
+    .meta {
+      color: var(--sub);
+      font-size: 0.84rem;
+    }
+    a { color: var(--accent); }
+    footer {
+      text-align: center;
+      color: var(--sub);
+      font-size: 0.82rem;
+      margin-top: 28px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>PACE サポート</h1>
+      <p class="subtitle">数字に「主観」と「食事」を足して、今日の練習と回復を判断するコンディション管理アプリ</p>
+    </header>
+
+    <nav aria-label="ページ内目次">
+      <a href="#status">お知らせ・稼働状況</a>
+      <a href="#backup">バックアップと復元</a>
+      <a href="#troubleshooting">トラブル対処</a>
+      <a href="#billing">解約・返金案内</a>
+      <a href="#privacy">プライバシーポリシー</a>
+      <a href="#contact">お問い合わせ</a>
+    </nav>
+
+    <section id="status">
+      <h2>お知らせ・稼働状況</h2>
+      <div class="status-badge">現在：重大な障害は報告されていません</div>
+      <p>アプリが起動しない場合や緊急の不具合が発生した場合は、このページに最新の状況とデータ保全・復旧手順を掲載します。</p>
+      <p class="meta">最終確認日: 2026年12月20日</p>
+    </section>
+
+    <section id="backup">
+      <h2>データのバックアップと復元</h2>
+      <p>PACE の記録はすべてお使いの iPhone 端末内に保存されます。機種変更や万が一の備えとして、定期的なバックアップをおすすめします。</p>
+
+      <h3>1. 復元用バックアップ（JSON）の書き出し</h3>
+      <ol>
+        <li>アプリ内の「設定」＞「プライバシー・データ管理」を開きます。</li>
+        <li>「復元用バックアップをJSONで書き出す」をタップし、「ファイル」アプリや安全な保存先へ保存します。</li>
+      </ol>
+      <p class="meta">※バックアップファイルには認証トークン等の秘密情報は含まれません。</p>
+
+      <h3>2. 練習履歴の閲覧用データ（CSV）の書き出し</h3>
+      <p>「練習履歴を閲覧用CSVで書き出す」から、表計算ソフトで開ける形式のファイルを出力できます（閲覧用であり、アプリへの復元にはJSONバックアップを使用します）。</p>
+
+      <h3>3. バックアップからの復元</h3>
+      <ol>
+        <li>「設定」＞「プライバシー・データ管理」＞「バックアップJSONから復元する」をタップします。</li>
+        <li>保存済みのJSONファイルを選ぶと、復元前に記録件数のプレビューが表示されます。</li>
+        <li>内容を確認して「バックアップを復元する」を選ぶと、現在のデータを自動退避したうえで反映されます。失敗した場合は元の状態へ自動で戻ります。</li>
+      </ol>
+    </section>
+
+    <section id="troubleshooting">
+      <h2>よくあるトラブルと対処法</h2>
+      <h3>Appleヘルスケアのデータが反映されない</h3>
+      <ul>
+        <li>iPhoneの「設定」＞「プライバシーとセキュリティ」＞「ヘルスケア」＞「PACE」で読み取り権限がオンになっているかご確認ください。</li>
+        <li>権限を確認したあと、PACEの「設定」＞「Appleヘルスケア連携」＞「今すぐ取得」をお試しください。</li>
+      </ul>
+
+      <h3>ホーム画面に「データ読み込みに関する警告」が出た</h3>
+      <ul>
+        <li>破損して読み込めなくなったファイルが見つかった場合、PACEはデータを消さずに別名で退避し、画面上部に警告を表示します。</li>
+        <li>念のため「復元用バックアップをJSONで書き出す」で現状を保存したうえで、過去にお持ちの正常なJSONバックアップがあれば復元をお試しください。</li>
+      </ul>
+
+      <h3>アプリ内の全データを削除したい</h3>
+      <ul>
+        <li>「設定」＞「プライバシー・データ管理」＞「すべてのローカルデータを削除」から、端末内の記録・食事写真・キャッシュ・プリセット・認証情報を一括削除できます。</li>
+        <li>この操作では、Appleヘルスケア本体に保存されているデータは削除されません。</li>
+      </ul>
+    </section>
+
+    <section id="billing">
+      <h2>サブスクリプションの解約・返金について</h2>
+      <p>有料プランをご利用の場合（導入時）、ご契約・自動更新の管理および解約は Apple ID のサブスクリプション設定からいつでも行えます。</p>
+      <ul>
+        <li><strong>解約後もご自身の記録は閲覧・書き出し可能</strong>です。契約終了を理由に端末内の記録を削除することはありません。</li>
+        <li>課金の返金申請は Apple の窓口からお手続きください：<a href="https://support.apple.com/ja-jp/118223" rel="noopener noreferrer" target="_blank">Apple サポート（返金手続き）</a>（返金の可否は Apple の基準により判断されます）。</li>
+      </ul>
+    </section>
+
+    <section id="privacy">
+      <h2>プライバシーポリシー</h2>
+      <p class="meta">最終更新日: 2026年12月20日</p>
+
+      <h3>1. 取得する健康情報・データと利用目的</h3>
+      <ul>
+        <li><strong>Appleヘルスケア（HealthKit）データ</strong>：体重、睡眠時間、心拍変動（HRV）、安静時心拍数、VO₂max、消費エネルギー、ワークアウト履歴、食事栄養。日々のコンディション・負荷バランス・カロリー収支の可視化に利用します。ユーザーが有効にした場合のみ、PACEで記録した栄養データをAppleヘルスケアへ書き戻します。</li>
+        <li><strong>アプリ内での記録データ</strong>：食事内容、疲労感、痛み、運動強度（RPE）、明日の練習予定、定番メニュー・栄養プリセット。</li>
+        <li><strong>写真ライブラリ・カメラ</strong>：端末内での食事記録およびオンデバイスOCRによる栄養成分表の読み取り。元の写真を変更・削除しません。</li>
+        <li><strong>カレンダー（任意）</strong>：明日の空き時間枠の参照および練習予定の追加。</li>
+      </ul>
+      <p>Appleヘルスケアから取得したデータを広告、マーケティング、データブローカーへの提供、または第三者への販売には一切使用しません。</p>
+
+      <h3>2. データの保存場所と外部送信</h3>
+      <p>記録データおよび食事写真（縮小版JPEG）はすべてお使いの iPhone 端末内にのみ保存されます。初期公開版では、外部AIサービス・独自サーバー・広告SDK・第三者トラッキングへのデータ送信を行いません。</p>
+
+      <h3>3. エクスポート・復元・削除</h3>
+      <p>アプリ内の「設定」＞「プライバシー・データ管理」から、復元用JSONおよび閲覧用CSVの書き出し、JSONからの復元、ならびに端末内全データの削除が可能です。</p>
+    </section>
+
+    <section id="contact">
+      <h2>お問い合わせ</h2>
+      <p>不具合の報告やご質問は、以下の窓口までご連絡ください。</p>
+      <ul>
+        <li>運営者：PACE 開発者</li>
+        <li>連絡先メールアドレス：<strong><a href="mailto:cadence226.support@gmail.com">cadence226.support@gmail.com</a></strong></li>
+      </ul>
+      <div class="callout">
+        返信までにお時間をいただく場合があります。障害情報や復旧手順はこのページの「お知らせ・稼働状況」にも随時掲載します。
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2026 PACE
+    </footer>
+  </main>
+</body>
+</html>
